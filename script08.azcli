@@ -1,0 +1,5 @@
+#This script creates an Azure Web App 
+
+az appservice plan create -n "stagingplan10101010" -g "new-grp" --sku F1
+
+az webapp create -n "webapp1010101010" -g "new-grp" --plan "stagingplan10101010"

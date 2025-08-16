@@ -1,0 +1,6 @@
+#Creation of a VM by specifying size, image and other parameters.
+
+az vm image list --output table
+az vm list-sizes --location "Australia East"
+
+az vm create -g "new-grp" -n "appvm" --image Win2022Datacenter --admin-username "appuser" --size "Standard_B2s" --vnet-name "app-network" --subnet "SubnetA"

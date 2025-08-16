@@ -1,0 +1,3 @@
+#This script creates a storage account in Azure
+
+az storage account create -n "stagingstorage10101010" -g "new-grp" --kind "StorageV2" --sku "Standard_LRS"

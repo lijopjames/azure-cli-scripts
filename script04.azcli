@@ -1,0 +1,2 @@
+#Quick creation of a VM
+az vm create -g "new-grp" -n "appvm" --image Win2022Datacenter --admin-username "appuser" --size Standard_B2s

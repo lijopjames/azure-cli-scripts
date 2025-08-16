@@ -1,0 +1,2 @@
+#This script creates a Subnet within  the existing Virtual Network
+az network vnet subnet create -n "SubnetB" --address-prefixes 10.0.1.0/24 -g "new-grp" --vnet-name "app-network"

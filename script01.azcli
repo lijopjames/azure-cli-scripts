@@ -1,0 +1,2 @@
+#This script creates a resource group in Azure
+az group create --location "Australia East" --name "new-grp"

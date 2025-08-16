@@ -1,0 +1,5 @@
+#This script creates a data disk and attach it to an existing VM 
+
+az disk create -n "data-disk" -g "new-grp" -l "Australia East" --size-gb 16
+
+az vm disk attach --vm-name "appvm" --lun 0 -g "new-grp" -n "data-disk"
